@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harfino : apprendre à lire l'arabe dès 3 ans</title>
+<meta name="description" content="Ton enfant apprend à lire l'arabe, pas à pas, dès 3 ans. Sans publicité, sans abonnement. Sur Google Play et sur l'App Store.">
+<meta property="og:title" content="Harfino : apprendre à lire l'arabe dès 3 ans">
+<meta property="og:description" content="Une lettre, un son, un mot, une phrase. Sans publicité, sans abonnement.">
+<meta property="og:image" content="https://harfino-app.github.io/telecharger/partage.jpg">
+<meta property="og:url" content="https://harfino-app.github.io/telecharger/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#F4E3C8">
+<link rel="icon" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/icon-192.png">
+<style>
+@font-face{font-family:Baloo;src:url(baloo-700.woff2);font-weight:700;font-display:swap}
+@font-face{font-family:Baloo;src:url(baloo-800.woff2);font-weight:800;font-display:swap}
+@font-face{font-family:Naskh;src:url(naskh.woff2);font-weight:600;font-display:swap}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Baloo,system-ui,sans-serif;font-weight:700;color:#1E2A4A;background:#F4E3C8;line-height:1.35}
+main{max-width:520px;margin:0 auto;padding:14px 18px 36px;text-align:center}
+.logo{position:relative;z-index:1;display:block;width:min(62%,280px);height:auto;margin:6px auto 0}
+.fam{display:block;width:100%;height:auto;margin:-14px auto -26px}
+h1{position:relative;font-weight:800;font-size:clamp(1.7rem,7.4vw,2.25rem);line-height:1.12;margin:0 0 6px;text-wrap:balance}
+.sub{font-size:1.1rem;margin:0 0 16px;color:#46506B;text-wrap:balance}
+.btns{display:flex;flex-direction:column;gap:12px}
+.btn{display:block;padding:15px 18px 13px;border-radius:18px;font-weight:800;font-size:1.2rem;text-decoration:none;color:#fff;background:#0E766B;box-shadow:0 5px 0 #09534B}
+.btn.b{background:#1E2A4A;box-shadow:0 5px 0 #0F162B}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #09534B}
+.btn:focus-visible,.lg a:focus-visible,footer a:focus-visible{outline:3px solid #B06F00;outline-offset:3px}
+.prix{text-wrap:balance;font-size:.98rem;color:#46506B;margin:14px 0 0}
+h2{font-weight:800;font-size:1.4rem;margin:34px 0 12px;text-wrap:balance}
+.pas{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0;padding:0;list-style:none}
+.pas li{background:#FFFBF1;border-radius:18px;padding:12px 8px 10px;box-shadow:0 3px 0 #DFCFA9}
+.pas span{display:flex;align-items:center;justify-content:center;height:88px;font-family:Naskh,serif;font-weight:600;font-size:3.5rem;color:#8F6206;line-height:1}
+.pas .ph{font-size:1.9rem}
+.oui{list-style:none;margin:26px 0 0;padding:0;text-align:left}
+.oui li{padding:12px 4px 12px 36px;border-top:2px solid #E0D0AB;position:relative;font-size:1.06rem}
+.oui li:last-child{border-bottom:2px solid #E0D0AB}
+.oui li::before{content:"";position:absolute;left:8px;top:17px;width:9px;height:15px;border:solid #0E766B;border-width:0 4px 4px 0;transform:rotate(42deg)}
+.lg{margin:28px 0 0;display:flex;flex-wrap:wrap;gap:4px 6px;justify-content:center}
+.lg a{color:#1E2A4A;padding:10px 10px;border-radius:12px;font-size:1rem}
+.lg a[aria-current]{background:#FFFBF1;text-decoration:none}
+footer{margin-top:14px;font-size:.95rem} footer a{color:#46506B;display:inline-block;padding:8px}
+</style>
+</head>
+<body>
+<main>
+<img class="logo" src="logo.webp" width="640" height="175" alt="Harfino">
+<img class="fam" src="famille.webp" width="880" height="880" alt="">
+<h1 data-t="h1">Ton enfant apprend à lire l’arabe</h1>
+<p class="sub" data-t="sub">Pas à pas, dès 3 ans. Pas besoin de savoir lire pour commencer.</p>
+<div class="btns" id="haut">
+<a class="btn" data-s="g" data-t="gp" href="https://play.google.com/store/apps/details?id=com.dahmani.alif">Télécharger sur Google Play</a>
+<a class="btn b" data-s="a" data-t="as" href="https://apps.apple.com/app/id6841790010">Télécharger sur l'App Store</a>
+</div>
+<p class="prix" data-t="prix">Premières étapes gratuites. Version complète : un seul achat.</p>
+
+<h2 data-t="h2">Une étape après l'autre</h2>
+<ol class="pas">
+<li><span lang="ar" dir="rtl">ب</span><b data-t="p1">Une lettre</b></li>
+<li><span lang="ar" dir="rtl">بَ</span><b data-t="p2">Un son</b></li>
+<li><span lang="ar" dir="rtl">بَيْت</span><b data-t="p3">Un mot</b></li>
+<li><span class="ph" lang="ar" dir="rtl">هٰذَا بَيْتُنَا</span><b data-t="p4">Une phrase</b></li>
+</ol>
+
+<ul class="oui">
+<li data-t="o1">Plus de 1 200 mots illustrés</li>
+<li data-t="o2">Tu suis ses progrès et tu choisis son temps d'écran</li>
+<li data-t="o3">Sans publicité, sans abonnement</li>
+<li data-t="o4">Fonctionne sans connexion internet</li>
+<li data-t="o5">Toute la mosquée est gratuite</li>
+</ul>
+
+<h2 data-t="fin">Commence avec ton enfant</h2>
+<div class="btns" id="bas"></div>
+
+<nav class="lg" aria-label="Langue / Language">
+<a href="?l=fr" lang="fr">Français</a><a href="?l=en" lang="en">English</a><a href="?l=es" lang="es">Español</a><a href="?l=it" lang="it">Italiano</a><a href="?l=de" lang="de">Deutsch</a><a href="?l=nl" lang="nl">Nederlands</a>
+</nav>
+<footer><a href="../" data-t="aide">Aide</a> <a href="../privacy.html" data-t="conf">Confidentialité</a></footer>
+</main>
+<script>
+var T={
+en:{ti:"Harfino: learn to read Arabic from age 3",h1:"Your child learns to read Arabic",sub:"Step by step, from age 3. No need to know how to read to start.",gp:"Download on Google Play",as:"Download on the App Store",prix:"First steps free. Full version: one single purchase.",h2:"One step at a time",p1:"One letter",p2:"One sound",p3:"One word",p4:"One sentence",o1:"More than 1,200 illustrated words",o2:"You follow the progress and choose the screen time",o3:"No ads, no subscription",o4:"Works without an internet connection",o5:"The whole mosque area is free",fin:"Start with your child",aide:"Help",conf:"Privacy"},
+es:{ti:"Harfino: aprender a leer árabe desde los 3 años",h1:"Tu hijo aprende a leer árabe",sub:"Paso a paso, desde los 3 años. No hace falta saber leer para empezar.",gp:"Descargar en Google Play",as:"Descargar en el App Store",prix:"Primeras etapas gratis. Versión completa: un solo pago.",h2:"Una etapa tras otra",p1:"Una letra",p2:"Un sonido",p3:"Una palabra",p4:"Una frase",o1:"Más de 1200 palabras ilustradas",o2:"Tú sigues sus progresos y eliges su tiempo de pantalla",o3:"Sin publicidad, sin suscripción",o4:"Funciona sin conexión a internet",o5:"Toda la mezquita es gratis",fin:"Empieza con tu hijo",aide:"Ayuda",conf:"Privacidad"},
+it:{ti:"Harfino: imparare a leggere l'arabo dai 3 anni",h1:"Tuo figlio impara a leggere l'arabo",sub:"Passo dopo passo, dai 3 anni. Non serve saper leggere per iniziare.",gp:"Scarica su Google Play",as:"Scarica sull'App Store",prix:"Prime tappe gratuite. Versione completa: un solo acquisto.",h2:"Una tappa alla volta",p1:"Una lettera",p2:"Un suono",p3:"Una parola",p4:"Una frase",o1:"Più di 1200 parole illustrate",o2:"Tu segui i suoi progressi e scegli il tempo davanti allo schermo",o3:"Senza pubblicità, senza abbonamento",o4:"Funziona senza connessione a internet",o5:"Tutta la moschea è gratuita",fin:"Inizia con tuo figlio",aide:"Assistenza",conf:"Privacy"},
+de:{ti:"Harfino: Arabisch lesen lernen ab 3 Jahren",h1:"Dein Kind lernt Arabisch lesen",sub:"Schritt für Schritt, ab 3 Jahren. Zum Anfangen muss es noch nicht lesen können.",gp:"Bei Google Play laden",as:"Im App Store laden",prix:"Erste Schritte kostenlos. Vollversion: ein einmaliger Kauf.",h2:"Ein Schritt nach dem anderen",p1:"Ein Buchstabe",p2:"Ein Laut",p3:"Ein Wort",p4:"Ein Satz",o1:"Über 1.200 illustrierte Wörter",o2:"Du siehst die Fortschritte und bestimmst die Bildschirmzeit",o3:"Ohne Werbung, ohne Abo",o4:"Funktioniert ohne Internetverbindung",o5:"Die ganze Moschee ist kostenlos",fin:"Fang mit deinem Kind an",aide:"Hilfe",conf:"Datenschutz"},
+nl:{ti:"Harfino: Arabisch leren lezen vanaf 3 jaar",h1:"Je kind leert Arabisch lezen",sub:"Stap voor stap, vanaf 3 jaar. Je kind hoeft nog niet te kunnen lezen om te beginnen.",gp:"Downloaden via Google Play",as:"Downloaden in de App Store",prix:"Eerste stappen gratis. Volledige versie: één aankoop.",h2:"Stap voor stap",p1:"Eén letter",p2:"Eén klank",p3:"Eén woord",p4:"Eén zin",o1:"Meer dan 1.200 woorden met plaatjes",o2:"Jij volgt de vooruitgang en kiest de schermtijd",o3:"Zonder reclame, zonder abonnement",o4:"Werkt zonder internetverbinding",o5:"De hele moskee is gratis",fin:"Begin samen met je kind",aide:"Hulp",conf:"Privacy"}
+};
+(function(){
+ var q=(location.search.match(/[?&]l=([a-z]{2})/)||[])[1], n=(navigator.language||'fr').slice(0,2).toLowerCase();
+ // langue demandée, sinon celle du téléphone ; anglais si elle n'existe pas
+ var l=(q==='fr'||T[q])?q:(n==='fr'||T[n])?n:'en';
+ if(T[l]){document.title=T[l].ti;document.documentElement.lang=l;
+  document.querySelectorAll('[data-t]').forEach(function(e){var v=T[l][e.getAttribute('data-t')];if(v)e.textContent=v;});}
+ var c=document.querySelector('.lg a[lang="'+l+'"]');if(c)c.setAttribute('aria-current','true');
+ // iPhone et iPad : l'App Store en premier
+ var ua=navigator.userAgent, ios=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
+ var h=document.getElementById('haut'),g=h.children[0],a=h.children[1];
+ if(ios){h.insertBefore(a,g);a.className='btn';g.className='btn b';}
+ document.getElementById('bas').innerHTML=h.innerHTML;
+})();
+</script>
+</body>
+</html>
